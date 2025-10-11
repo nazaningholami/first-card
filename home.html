@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            width: 100%;
+            height: 100vh;
+            color: #2374ff;
+        }
+        form{
+            width: 50%;
+            padding: 12px;
+            border: 2px solid black;
+            height: fit-content;
+            margin: 12px auto;
+        }
+        form input{
+            width: 100%;
+            padding: 8px 0;
+            border-radius: 8px;
+            margin: 4px 0;
+        }
+        form select{
+            width: 100%;
+            padding: 8px 0;
+            border-radius: 8px;
+            margin: 4px 0;
+        }
+        input{
+            display: block;
+            margin: 10px 0;
+            padding: 10px 0;
+            width: 100%;
+            border-radius: 12px;
+        }
+        button{
+            padding: 8px 28px;
+            background-color: #2374ff;
+            color: white;
+            font-size: 12px;
+            border: none;
+            border-radius: 9px;
+            cursor: pointer;
+
+        }
+        button:hover{
+            background-color: greenyellow;
+            color: black;
+            border: 1px dotted;
+        }
+    </style>
+</head>
+<body>
+    <h1 style="text-align: center; color: #2374ff; ">Form About Html</h1>
+    <form>
+        <input type="text" placeholder="Entr your full name">
+        <input type="email" placeholder="Entr your email">
+        <input type="password" placeholder="Entr your password">
+        <select>
+            <option value="">غزنی</option>
+            <option value="">کابل</option>
+            <option value="">هرات</option>
+            <option value="">بامیان</option>
+            <option value="">مزار شریف</option>
+            <option value="">کندهار</option>
+            <option value="">بدخشان</option>
+            <option value="">بلخ</option>
+            <option value="">جوزجان</option>
+        </select>
+        <label>profile picture</label>
+        <input type="file">
+        <label>Male</label>
+        <input type="radio" name="gender" value="Male">
+        <label>Female</label>
+        <input type="radio" name="gender" value="Female">
+        <label>Rather not to say</label>
+        <input type="radio" name="gender" value="other">
+        <button>save</button>
+    </form>
+</body>
+</html>
